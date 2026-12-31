@@ -1,0 +1,7 @@
+__pycache__/
+env_site/
+db.sqlite3
+
+# Secrets: only templates may be committed
+.env*
+!.env*.example

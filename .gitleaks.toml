@@ -1,0 +1,6 @@
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Third-party packages in the committed virtual environment"
+paths = ['(^|/)env_site/']
